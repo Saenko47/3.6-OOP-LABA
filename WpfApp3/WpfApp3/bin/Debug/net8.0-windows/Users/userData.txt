@@ -1,0 +1,44 @@
+[
+  {
+    "fName": "Dfsfd",
+    "lName": "Dfsfd",
+    "email": "Dfsfd@gmail.com",
+    "login": "Dfsfd",
+    "password": "aSDdS"
+  },
+  {
+    "fName": "Dfsfd",
+    "lName": "Dfsfd",
+    "email": "Dfsfd@gmail.com",
+    "login": "Dfsfd2",
+    "password": "aSDdS"
+  },
+  {
+    "fName": "Dfsfd",
+    "lName": "Dfsfd",
+    "email": "Dfsfd@gmail.com",
+    "login": "Dfsfd21",
+    "password": "aSDdS"
+  },
+  {
+    "fName": "Ivan",
+    "lName": "Golovin",
+    "email": "ghas@gmail.com",
+    "login": "CAD",
+    "password": "CAD"
+  },
+  {
+    "fName": "ururu",
+    "lName": "ururu",
+    "email": "ururu@gmail.com",
+    "login": "bebra228",
+    "password": "ururu"
+  },
+  {
+    "fName": "ururu",
+    "lName": "ururu",
+    "email": "Bebraururu@gmail.com",
+    "login": "bebra2289",
+    "password": "ururu67"
+  }
+]

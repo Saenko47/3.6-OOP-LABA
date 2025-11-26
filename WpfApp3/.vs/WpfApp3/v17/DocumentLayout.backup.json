@@ -1,0 +1,152 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\WpfApp3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B8169022-5E89-4BB1-BAA1-8841DEF71ABD}|WpfApp3\\WpfApp3.csproj|c:\\users\\\u043E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\wpfapp3\\wpfapp3\\authorize.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B8169022-5E89-4BB1-BAA1-8841DEF71ABD}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\authorize.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8169022-5E89-4BB1-BAA1-8841DEF71ABD}|WpfApp3\\WpfApp3.csproj|c:\\users\\\u043E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\wpfapp3\\wpfapp3\\authorize.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8169022-5E89-4BB1-BAA1-8841DEF71ABD}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\authorize.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8169022-5E89-4BB1-BAA1-8841DEF71ABD}|WpfApp3\\WpfApp3.csproj|c:\\users\\\u043E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\wpfapp3\\wpfapp3\\validator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8169022-5E89-4BB1-BAA1-8841DEF71ABD}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\validator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8169022-5E89-4BB1-BAA1-8841DEF71ABD}|WpfApp3\\WpfApp3.csproj|c:\\users\\\u043E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\wpfapp3\\wpfapp3\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8169022-5E89-4BB1-BAA1-8841DEF71ABD}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8169022-5E89-4BB1-BAA1-8841DEF71ABD}|WpfApp3\\WpfApp3.csproj|c:\\users\\\u043E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\wpfapp3\\wpfapp3\\serelializeuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8169022-5E89-4BB1-BAA1-8841DEF71ABD}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\serelializeuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8169022-5E89-4BB1-BAA1-8841DEF71ABD}|WpfApp3\\WpfApp3.csproj|c:\\users\\\u043E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\wpfapp3\\wpfapp3\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8169022-5E89-4BB1-BAA1-8841DEF71ABD}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8169022-5E89-4BB1-BAA1-8841DEF71ABD}|WpfApp3\\WpfApp3.csproj|c:\\users\\\u043E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\wpfapp3\\wpfapp3\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B8169022-5E89-4BB1-BAA1-8841DEF71ABD}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8169022-5E89-4BB1-BAA1-8841DEF71ABD}|WpfApp3\\WpfApp3.csproj|c:\\users\\\u043E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\wpfapp3\\wpfapp3\\deserializeuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8169022-5E89-4BB1-BAA1-8841DEF71ABD}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\deserializeuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Validator.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\WpfApp3\\WpfApp3\\Validator.cs",
+              "RelativeDocumentMoniker": "WpfApp3\\Validator.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\WpfApp3\\WpfApp3\\Validator.cs",
+              "RelativeToolTip": "WpfApp3\\Validator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T17:36:49.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Authorize.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\WpfApp3\\WpfApp3\\Authorize.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp3\\Authorize.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\WpfApp3\\WpfApp3\\Authorize.xaml.cs",
+              "RelativeToolTip": "WpfApp3\\Authorize.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T17:12:20.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Authorize.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\WpfApp3\\WpfApp3\\Authorize.xaml",
+              "RelativeDocumentMoniker": "WpfApp3\\Authorize.xaml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\WpfApp3\\WpfApp3\\Authorize.xaml",
+              "RelativeToolTip": "WpfApp3\\Authorize.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T17:12:15.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DeserializeUser.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\WpfApp3\\WpfApp3\\DeserializeUser.cs",
+              "RelativeDocumentMoniker": "WpfApp3\\DeserializeUser.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\WpfApp3\\WpfApp3\\DeserializeUser.cs",
+              "RelativeToolTip": "WpfApp3\\DeserializeUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:42:33.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SerelializeUser.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\WpfApp3\\WpfApp3\\SerelializeUser.cs",
+              "RelativeDocumentMoniker": "WpfApp3\\SerelializeUser.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\WpfApp3\\WpfApp3\\SerelializeUser.cs",
+              "RelativeToolTip": "WpfApp3\\SerelializeUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T11:26:29.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\WpfApp3\\WpfApp3\\User.cs",
+              "RelativeDocumentMoniker": "WpfApp3\\User.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\WpfApp3\\WpfApp3\\User.cs",
+              "RelativeToolTip": "WpfApp3\\User.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACMAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T10:27:36.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\WpfApp3\\WpfApp3\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp3\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\WpfApp3\\WpfApp3\\MainWindow.xaml",
+              "RelativeToolTip": "WpfApp3\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T10:27:00.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\WpfApp3\\WpfApp3\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp3\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\WpfApp3\\WpfApp3\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp3\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACcAAABnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T10:26:57.665Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

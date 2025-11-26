@@ -1,0 +1,47 @@
+﻿<Window x:Class="WpfApp3.Authorize"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp3"
+        mc:Ignorable="d"
+        Title="Authorize" Height="450" Width="800">
+    <Window.Resources>
+        <Style x:Key="InputTextStyle" TargetType="TextBox">
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="FontSize" Value="15"/>
+            <Setter Property="HorizontalAlignment" Value="Stretch" />
+            <Setter Property="VerticalAlignment" Value="Stretch"/>
+            <Setter Property="TextAlignment" Value="Center"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+        </Style>
+        <Style x:Key="labelOutput" TargetType="TextBlock">
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="FontSize" Value="20"/>
+        </Style>
+    </Window.Resources>
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <TextBlock Grid.Column="1" Grid.Row="0" Text="Authorize" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize ="40"/>
+        <TextBlock Grid.Column="1" Grid.Row="1" Style="{StaticResource labelOutput}" Text="Login:"/>
+        <TextBox x:Name ="ALogin" Grid.Column="1" Grid.Row="2" Style="{StaticResource InputTextStyle}"/>
+        <TextBlock Grid.Column="1" Grid.Row="3" Style="{StaticResource labelOutput}" Text="Password:"/>
+        <TextBox x:Name ="APassword" Grid.Column="1" Grid.Row="4" Style="{StaticResource InputTextStyle}"/>
+        <Button x:Name="SubmitButton" Grid.Column="1" Grid.Row="5" Content="Submit" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" Click="ASubmitButton" />
+    </Grid>
+</Window>

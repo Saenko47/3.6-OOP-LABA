@@ -1,0 +1,253 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CCBBF873-ABA3-4EA9-B233-D8A165B7FBC3}|2048game\\2048game.csproj|c:\\users\\\u043E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\gridprinter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCBBF873-ABA3-4EA9-B233-D8A165B7FBC3}|2048game\\2048game.csproj|solutionrelative:2048game\\gridprinter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCBBF873-ABA3-4EA9-B233-D8A165B7FBC3}|2048game\\2048game.csproj|c:\\users\\\u043E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\gamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCBBF873-ABA3-4EA9-B233-D8A165B7FBC3}|2048game\\2048game.csproj|solutionrelative:2048game\\gamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCBBF873-ABA3-4EA9-B233-D8A165B7FBC3}|2048game\\2048game.csproj|c:\\users\\\u043E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\iviev.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCBBF873-ABA3-4EA9-B233-D8A165B7FBC3}|2048game\\2048game.csproj|solutionrelative:2048game\\iviev.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCBBF873-ABA3-4EA9-B233-D8A165B7FBC3}|2048game\\2048game.csproj|c:\\users\\\u043E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\tile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCBBF873-ABA3-4EA9-B233-D8A165B7FBC3}|2048game\\2048game.csproj|solutionrelative:2048game\\tile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCBBF873-ABA3-4EA9-B233-D8A165B7FBC3}|2048game\\2048game.csproj|c:\\users\\\u043E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\gameviev.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCBBF873-ABA3-4EA9-B233-D8A165B7FBC3}|2048game\\2048game.csproj|solutionrelative:2048game\\gameviev.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCBBF873-ABA3-4EA9-B233-D8A165B7FBC3}|2048game\\2048game.csproj|c:\\users\\\u043E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CCBBF873-ABA3-4EA9-B233-D8A165B7FBC3}|2048game\\2048game.csproj|solutionrelative:2048game\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCBBF873-ABA3-4EA9-B233-D8A165B7FBC3}|2048game\\2048game.csproj|c:\\users\\\u043E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\islide.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCBBF873-ABA3-4EA9-B233-D8A165B7FBC3}|2048game\\2048game.csproj|solutionrelative:2048game\\islide.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCBBF873-ABA3-4EA9-B233-D8A165B7FBC3}|2048game\\2048game.csproj|c:\\users\\\u043E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\gamefield.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCBBF873-ABA3-4EA9-B233-D8A165B7FBC3}|2048game\\2048game.csproj|solutionrelative:2048game\\gamefield.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCBBF873-ABA3-4EA9-B233-D8A165B7FBC3}|2048game\\2048game.csproj|c:\\users\\\u043E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\movetiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCBBF873-ABA3-4EA9-B233-D8A165B7FBC3}|2048game\\2048game.csproj|solutionrelative:2048game\\movetiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCBBF873-ABA3-4EA9-B233-D8A165B7FBC3}|2048game\\2048game.csproj|c:\\users\\\u043E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\randotilecreator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCBBF873-ABA3-4EA9-B233-D8A165B7FBC3}|2048game\\2048game.csproj|solutionrelative:2048game\\randotilecreator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCBBF873-ABA3-4EA9-B233-D8A165B7FBC3}|2048game\\2048game.csproj|c:\\users\\\u043E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCBBF873-ABA3-4EA9-B233-D8A165B7FBC3}|2048game\\2048game.csproj|solutionrelative:2048game\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCBBF873-ABA3-4EA9-B233-D8A165B7FBC3}|2048game\\2048game.csproj|c:\\users\\\u043E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\itilefabric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCBBF873-ABA3-4EA9-B233-D8A165B7FBC3}|2048game\\2048game.csproj|solutionrelative:2048game\\itilefabric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCBBF873-ABA3-4EA9-B233-D8A165B7FBC3}|2048game\\2048game.csproj|c:\\users\\\u043E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\tilefabric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCBBF873-ABA3-4EA9-B233-D8A165B7FBC3}|2048game\\2048game.csproj|solutionrelative:2048game\\tilefabric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCBBF873-ABA3-4EA9-B233-D8A165B7FBC3}|2048game\\2048game.csproj|c:\\users\\\u043E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\iaddrandomtile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCBBF873-ABA3-4EA9-B233-D8A165B7FBC3}|2048game\\2048game.csproj|solutionrelative:2048game\\iaddrandomtile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GridPrinter.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\GridPrinter.cs",
+              "RelativeDocumentMoniker": "2048game\\GridPrinter.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\GridPrinter.cs",
+              "RelativeToolTip": "2048game\\GridPrinter.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwDYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T14:59:52.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IViev.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\IViev.cs",
+              "RelativeDocumentMoniker": "2048game\\IViev.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\IViev.cs",
+              "RelativeToolTip": "2048game\\IViev.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T13:00:58.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameController.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\GameController.cs",
+              "RelativeDocumentMoniker": "2048game\\GameController.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\GameController.cs",
+              "RelativeToolTip": "2048game\\GameController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T13:02:07.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GameViev.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\GameViev.cs",
+              "RelativeDocumentMoniker": "2048game\\GameViev.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\GameViev.cs",
+              "RelativeToolTip": "2048game\\GameViev.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T12:57:31.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ISlide.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\ISlide.cs",
+              "RelativeDocumentMoniker": "2048game\\ISlide.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\ISlide.cs",
+              "RelativeToolTip": "2048game\\ISlide.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T14:57:38.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GameField.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\GameField.cs",
+              "RelativeDocumentMoniker": "2048game\\GameField.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\GameField.cs",
+              "RelativeToolTip": "2048game\\GameField.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T13:28:38.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RandoTileCreator.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\RandoTileCreator.cs",
+              "RelativeDocumentMoniker": "2048game\\RandoTileCreator.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\RandoTileCreator.cs",
+              "RelativeToolTip": "2048game\\RandoTileCreator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T14:05:31.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MoveTiles.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\MoveTiles.cs",
+              "RelativeDocumentMoniker": "2048game\\MoveTiles.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\MoveTiles.cs",
+              "RelativeToolTip": "2048game\\MoveTiles.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwDYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T13:50:30.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Tile.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\Tile.cs",
+              "RelativeDocumentMoniker": "2048game\\Tile.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\Tile.cs",
+              "RelativeToolTip": "2048game\\Tile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T13:28:47.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IAddRandomTile.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\IAddRandomTile.cs",
+              "RelativeDocumentMoniker": "2048game\\IAddRandomTile.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\IAddRandomTile.cs",
+              "RelativeToolTip": "2048game\\IAddRandomTile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T14:02:21.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TileFabric.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\TileFabric.cs",
+              "RelativeDocumentMoniker": "2048game\\TileFabric.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\TileFabric.cs",
+              "RelativeToolTip": "2048game\\TileFabric.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T13:53:30.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ITileFabric.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\ITileFabric.cs",
+              "RelativeDocumentMoniker": "2048game\\ITileFabric.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\ITileFabric.cs",
+              "RelativeToolTip": "2048game\\ITileFabric.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T14:03:53.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "2048game\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\MainWindow.xaml",
+              "RelativeToolTip": "2048game\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-25T12:25:55.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "2048game\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u043A\u0441\u0456\u0439\\source\\repos\\2048game\\2048game\\MainWindow.xaml.cs",
+              "RelativeToolTip": "2048game\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAADwvxYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T12:25:53.908Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
